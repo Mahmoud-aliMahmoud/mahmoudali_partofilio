@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Mahmoud Ali Mahmoud — freelance fullstack developer. ASP.NET Core, Web APIs, and modern frontend development."
+    />
+    <title>Home | Mahmoud Ali Mahmoud</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">Mahmoud Ali Mahmoud</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open menu"
+        >
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a class="active" href="index.html">Home</a></li>
+            <li><a href="bio.html">Bio</a></li>
+            <li><a href="service.html">Services</a></li>
+            <li><a href="conact.html">Contact</a></li>
+            <li><a class="lang-switch" href="index-ar.html" hreflang="ar" lang="ar">العربية</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="page-main">
+      <section class="hero page-section" aria-labelledby="hero-heading">
+        <div class="hero-inner">
+          <p class="hero-label">Freelance developer</p>
+          <h1 id="hero-heading">Mahmoud Ali Mahmoud</h1>
+          <p class="hero-lead">
+            Fullstack developer (ASP.NET Core, C#, Web APIs, SQL Server);
+            professional websites with HTML, CSS, JavaScript, and Bootstrap.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary connect-btn" href="conact.html" aria-label="Connect with Mahmoud">
+              <span class="connect-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path
+                    d="M10.59 13.41a1 1 0 0 1 0-1.41l3.18-3.18a3 3 0 1 1 4.24 4.24l-2.12 2.12a3 3 0 0 1-4.24 0 1 1 0 1 1 1.41-1.41 1 1 0 0 0 1.42 0l2.12-2.12a1 1 0 1 0-1.42-1.42l-3.17 3.18a1 1 0 0 1-1.42 0Zm2.82-2.82a1 1 0 0 1 0 1.41l-3.18 3.18a3 3 0 0 1-4.24-4.24l2.12-2.12a3 3 0 0 1 4.24 0 1 1 0 0 1-1.41 1.41 1 1 0 0 0-1.42 0L7.4 11.34a1 1 0 0 0 1.42 1.42l3.17-3.18a1 1 0 0 1 1.42 0Z"
+                  ></path>
+                </svg>
+              </span>
+              Connect
+            </a>
+            <a class="btn btn-outline" href="bio.html">Read Bio</a>
+            <a
+              class="btn btn-outline"
+              href="cv-mahmoud-ali.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View CV</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-inner">
+        <p>&copy; <span id="year"></span> Mahmoud Ali Mahmoud. Freelance developer.</p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

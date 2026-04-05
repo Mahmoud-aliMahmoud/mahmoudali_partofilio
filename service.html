@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Services page for Mahmoud Ali Mahmoud, freelance fullstack developer."
+    />
+    <title>Services | Mahmoud Ali Mahmoud</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">Mahmoud Ali Mahmoud</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open menu"
+        >
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="bio.html">Bio</a></li>
+            <li><a class="active" href="service.html">Services</a></li>
+            <li><a href="conact.html">Contact</a></li>
+            <li><a class="lang-switch" href="service-ar.html" hreflang="ar" lang="ar">العربية</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="page-main">
+      <section id="services" class="section services page-section" aria-labelledby="services-heading">
+        <div class="section-inner">
+          <h2 id="services-heading">Services I provide</h2>
+          <p class="section-intro">
+            Freelance engagements focused on reliable backends, clear UIs, and
+            lasting code quality.
+          </p>
+          <ul class="service-grid">
+            <li class="service-card">
+              <h3>Responsive Website Development</h3>
+              <p>Layouts that work across phones, tablets, and desktops.</p>
+            </li>
+            <li class="service-card">
+              <h3>Web APIs &amp; Integration</h3>
+              <p>APIs that connect sites to apps and external services.</p>
+            </li>
+            <li class="service-card">
+              <h3>Dashboards &amp; Admin Panels</h3>
+              <p>Clear, usable interfaces for managing data and operations.</p>
+            </li>
+            <li class="service-card">
+              <h3>Bilingual Websites (Arabic &amp; English)</h3>
+              <p>Content and layout that support both languages.</p>
+            </li>
+            <li class="service-card">
+              <h3>UI/UX Implementation</h3>
+              <p>Turning designs into fast, polished frontends.</p>
+            </li>
+            <li class="service-card">
+              <h3>Maintenance &amp; Support</h3>
+              <p>Ongoing fixes, updates, and improvements.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-inner">
+        <p>&copy; <span id="year"></span> Mahmoud Ali Mahmoud. Freelance developer.</p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

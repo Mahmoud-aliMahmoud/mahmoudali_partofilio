@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="صفحة السيرة لمحمود علي محمود، مطور ويب متكامل مستقل."
+    />
+    <title>السيرة | محمود علي محمود</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">تخطي إلى المحتوى</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index-ar.html">محمود علي محمود</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="فتح القائمة"
+        >
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="التنقل الرئيسي">
+          <ul class="nav-list">
+            <li><a href="index-ar.html">الرئيسية</a></li>
+            <li><a class="active" href="bio-ar.html">السيرة</a></li>
+            <li><a href="service-ar.html">الخدمات</a></li>
+            <li><a href="conact-ar.html">اتصل بي</a></li>
+            <li><a class="lang-switch" href="bio.html" hreflang="en" lang="en">English</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="page-main">
+      <section id="about" class="section about page-section" aria-labelledby="about-heading">
+        <div class="section-inner">
+          <h2 id="about-heading">السيرة</h2>
+          <div class="about-body">
+            <p>
+              أنا مطور ويب متكامل متخصص في ASP.NET Core وC#، مع خبرة قوية في بناء
+              واجهات برمجة التطبيقات وربطها بقواعد بيانات SQL Server. أكتب كودًا
+              نظيفًا وقابلًا للصيانة وفق أفضل الممارسات مثل Clean Architecture
+              ونمط Repository، بهدف تقديم حلول قابلة للتوسع وعملية.
+            </p>
+            <p>
+              على جانب الواجهات الأمامية، أصمم مواقع احترافية تجمع بين تصميم عصري
+              وأداء سلس باستخدام HTML وCSS وJavaScript وBootstrap.
+            </p>
+            <ul class="about-list">
+              <li>مواقع متجاوبة لجميع أحجام الشاشات.</li>
+              <li>لوحات تحكم وإدارة بتجربة استخدام واضحة.</li>
+              <li>واجهات برمجة تربط المواقع بالتطبيقات والخدمات.</li>
+              <li>مواقع ثنائية اللغة (عربي وإنجليزي).</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-inner">
+        <p>&copy; <span id="year"></span> محمود علي محمود. مطور مستقل.</p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
